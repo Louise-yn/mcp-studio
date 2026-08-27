@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MCP Studio — r-stats × ENA</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <h1>MCP Studio</h1>
+  <p class="subtitle">同一個介面呼叫 <code>r-stats-mcp</code> 與 <code>ena-mcp</code> 的工具</p>
+  <div id="status-bar" class="status-bar">載入伺服器狀態中…</div>
+</header>
+
+<nav class="tabs">
+  <button class="tab-btn active" data-tab="rstats">R 統計分析</button>
+  <button class="tab-btn" data-tab="ena">ENA 網絡分析</button>
+</nav>
+
+<main>
+  <section id="tab-rstats" class="tab-panel active">
+    <div class="panel">
+      <h2>1. 上傳資料</h2>
+      <input type="file" id="csv-file" accept=".csv,.tsv,.xlsx,.xls,.sav,.dta,.rds,.rdata,.json,.parquet" />
+      <button id="upload-btn">上傳</button>
+      <span id="upload-result" class="hint"></span>
+      <p class="hint">上傳後，把檔名填進下面 <code>data_load</code> 工具的 <code>path</code> 欄位即可（例如 <code>survey.csv</code>）。</p>
+    </div>
+
+    <div class="panel">
+      <h2>2. 選擇工具並執行</h2>
+      <div class="quick-actions">
+        <button class="quick-btn" data-server="rstats" data-tool="r_session_info">Session Info</button>
+        <button class="quick-btn" data-server="rstats" data-tool="data_list">列出資料/模型</button>
+      </div>
+      <label>工具</label>
+      <select id="rstats-tool-select"></select>
+      <p id="rstats-tool-desc" class="hint"></p>
+      <div id="rstats-form" class="form-grid"></div>
+      <button id="rstats-run-btn">執行</button>
+    </div>
+
+    <div class="panel">
+      <h2>結果</h2>
+      <div id="rstats-result" class="result"></div>
+    </div>
+  </section>
+
+  <section id="tab-ena" class="tab-panel">
+    <div class="panel">
+      <h2>1. 快速檢查</h2>
+      <div class="quick-actions">
+        <button class="quick-btn" data-server="ena" data-tool="ena_check_session">檢查登入狀態</button>
+      </div>
+      <p class="hint">如果尚未設定 webENA session cookie，這裡會回報清楚的錯誤訊息，照著指示設定即可。</p>
+    </div>
+
+    <div class="panel">
+      <h2>2. 選擇工具並執行</h2>
+      <label>工具</label>
+      <select id="ena-tool-select"></select>
+      <p id="ena-tool-desc" class="hint"></p>
+      <div id="ena-form" class="form-grid"></div>
+      <button id="ena-run-btn">執行</button>
+    </div>
+
+    <div class="panel">
+      <h2>結果</h2>
+      <div id="ena-result" class="result"></div>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
