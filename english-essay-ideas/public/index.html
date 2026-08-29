@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>學測英文作文想法包</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <h1>學測英文作文想法包</h1>
+      <p class="sub" id="site-subtitle">111～115 學年度大考中心英文作文題目整理，依年份、題目建立可用的想法包</p>
+    </header>
+
+    <div class="disclaimer" id="disclaimer"></div>
+
+    <!-- YEAR LIST VIEW -->
+    <section id="view-list">
+      <div class="toolbar">
+        <input type="search" id="search-input" placeholder="搜尋題目關鍵字，例如：機器人、颱風、emoji、公園…" />
+      </div>
+      <div class="year-grid" id="year-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>找不到符合的題目，換個關鍵字試試。</p>
+    </section>
+
+    <!-- TOPIC DETAIL VIEW -->
+    <section id="view-detail" hidden>
+      <button class="back-btn" id="back-btn">← 回到年份列表</button>
+      <div id="detail-content"></div>
+    </section>
+
+    <footer class="site">
+      資料整理自大考中心公告及公開新聞報導；想法包內容為原創教學參考，非佳作原文。
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

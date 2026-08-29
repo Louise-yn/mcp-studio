@@ -1,5 +1,9 @@
 # MCP Studio
 
+> This repo also hosts an unrelated project in [`english-essay-ideas/`](./english-essay-ideas) —
+> a small platform for browsing Taiwan's GSAT (學測) English essay topics (111–115 學年度) and
+> associated writing idea packs. See that folder's own README for details.
+
 A tiny web UI that connects to two MCP (Model Context Protocol) servers over
 stdio — [r-stats-mcp](https://github.com/ian3738/r-stats-mcp) and
 [ena-mcp](https://github.com/ian3738/ena-mcp) — and lets you call their tools

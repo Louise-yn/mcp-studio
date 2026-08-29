@@ -1,0 +1,484 @@
+{
+  "meta": {
+    "title": "學測英文作文想法包",
+    "subtitle": "111～115 學年度學科能力測驗英文作文題目整理與想法包",
+    "disclaimer": "本平台的『官方題目與情境』整理自大考中心公告及新聞報導，並附上參考來源連結；由於本工作環境無法直接連線 ceec.edu.tw／大學問等網站抓取大考中心公布之佳作原文，因此各題的『想法包』（切入角度、論點、例證發想、字彙句型）為根據官方題目重新發想、原創撰寫的教學參考內容，並非佳作原文的抄錄或翻譯。建議與大考中心官網公布的佳作原文互相參照使用。",
+    "scoringCriteria": [
+      { "name": "內容 Content", "note": "是否切合題意、段落任務是否都有回應到（例如兩段各自要求的內容），細節是否具體、充分。" },
+      { "name": "組織 Organization", "note": "段落安排是否清楚、有無使用適當的連接詞與過渡句，論述是否有邏輯順序。" },
+      { "name": "文法句構 Grammar & Sentence Structure", "note": "文法正確、句型有變化（避免全篇都是簡單句），時態一致。" },
+      { "name": "字彙拼字 Vocabulary & Spelling", "note": "用字精準、拼字正確，能適度使用進階詞彙而非重複同一個字。" }
+    ],
+    "generalTips": [
+      "先花 1-2 分鐘畫重點：題目要求幾段？每段各自要回答什麼？漏答一個子項目就會扣內容分。",
+      "圖片題不要只是『列點翻譯』圖片元素，要加入合理的細節、感受或推論，讓描述更生動、更像一篇文章。",
+      "第二段的個人看法/經驗，盡量具體到『一次真實或合理的情境』，而不是空泛地說教。",
+      "善用轉折字：First, / In addition, / However, / As a result, / For example, / In my opinion, / Overall, 讓段落更有組織感。",
+      "字數通常建議 120～150 字以上；寫完務必抓時間檢查文法、時態、主詞動詞一致、拼字。"
+    ]
+  },
+  "topics": [
+    {
+      "id": "111",
+      "year": "111",
+      "examLabel": "111 學年度學科能力測驗",
+      "themeZh": "公園特色與理想公園",
+      "themeEn": "Park Features & My Ideal Park",
+      "prompt": {
+        "context": "題目提供公園 A、公園 B 兩張照片，兩座公園各有不同的設施與特色。",
+        "paragraphs": [
+          { "title": "第一段", "requirement": "描述圖 A、圖 B 兩座公園各自呈現的特色（設施、氛圍、使用族群等）。" },
+          { "title": "第二段", "requirement": "說明你心目中理想公園的樣貌與特色，並解釋你這樣設計／喜歡的理由。" }
+        ],
+        "note": "為二段式看圖寫作，第一段偏『描述』，第二段偏『個人觀點＋理由』。"
+      },
+      "ideaGroups": [
+        {
+          "label": "第二段：理想公園的切入角度",
+          "angles": [
+            {
+              "name": "生態放鬆型公園",
+              "nameEn": "A Nature & Relaxation Park",
+              "coreArgument": "公園最重要的價值，是讓人能暫時遠離喧囂、放鬆身心，因此理想公園應以綠意、水景與安靜角落為主。",
+              "supportingPoints": [
+                "林蔭步道，走起來涼爽舒適",
+                "一座小池塘，養魚或鴨子，增添生氣",
+                "樹下設置長椅，適合坐著看書或發呆",
+                "鳥鳴與微風能有效降低壓力、幫助放空",
+                "刻意減少過多商業設施，保留單純的自然感"
+              ],
+              "usefulVocab": ["greenery（綠意）", "shade（樹蔭）", "tranquility（寧靜）", "unwind（放鬆）", "fresh air（新鮮空氣）", "escape the hustle and bustle（逃離喧囂）", "recharge（充電、恢復精神）"],
+              "usefulSentences": [
+                "My ideal park would be a peaceful retreat filled with tall trees and a quiet pond.",
+                "After a long day at school, I could sit on a bench under the shade and simply unwind.",
+                "The soft sound of birds singing would help visitors relax and recharge."
+              ]
+            },
+            {
+              "name": "全齡共融運動公園",
+              "nameEn": "An All-Ages Sports & Recreation Park",
+              "coreArgument": "理想公園應該讓不同年齡層的人都『有事可做』，同時促進運動與社區互動，而不是只服務單一族群。",
+              "supportingPoints": [
+                "籃球場、慢跑道，滿足青少年與成人運動需求",
+                "有安全防護的兒童遊樂設施",
+                "為長輩設置的戶外健身器材",
+                "遊樂區旁設置座椅，方便家長看顧孩子",
+                "運動之外也能促進鄰里之間的互動與情感連結"
+              ],
+              "usefulVocab": ["recreational facilities（休閒設施）", "jogging track（慢跑道）", "community bonding（社區凝聚力）", "inclusive（具包容性的）", "all age groups（所有年齡層）", "foster interaction（促進互動）"],
+              "usefulSentences": [
+                "An ideal park should have something for everyone, from toddlers to grandparents.",
+                "By placing a jogging track and a playground side by side, the park would bring families closer together.",
+                "Regular exercise in a shared space encourages a stronger sense of community."
+              ]
+            },
+            {
+              "name": "永續共學公園",
+              "nameEn": "An Eco-Friendly & Educational Park",
+              "coreArgument": "理想公園不只要『看起來』綠意盎然，更應該實際落實環境教育與永續設計，讓逛公園同時也是一堂生活中的環境課。",
+              "supportingPoints": [
+                "太陽能路燈，減少能源消耗",
+                "雨水花園／滯洪設計，兼顧防洪與造景",
+                "標示本土原生植物名稱的解說牌",
+                "設置資源回收與堆肥站",
+                "用 QR code 連結生態知識，寓教於樂"
+              ],
+              "usefulVocab": ["sustainable（永續的）", "native plants（原生植物）", "biodiversity（生物多樣性）", "eco-friendly（環保的）", "raise awareness（提升意識）", "renewable energy（再生能源）"],
+              "usefulSentences": [
+                "My ideal park would not only look green but actually be green.",
+                "Solar-powered lamps and clearly labeled native plants would teach visitors to appreciate and protect nature.",
+                "Such a design shows that a park can both entertain us and educate us at the same time."
+              ]
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "第一段務必兩座公園『都要寫到』，且盡量寫出兩者的『對比』（例如一座偏自然、一座偏設施），而不是分開兩句各自介紹。",
+        "第二段的理由（because / this is because / therefore）不能省略——只描述『我想要什麼』但沒解釋『為什麼』會被扣內容分。",
+        "可以讓第二段呼應第一段：例如『我想融合圖A的OO與圖B的OO』，展現整合思考。"
+      ],
+      "sources": [
+        { "title": "111學年度學科能力測驗英文作文佳作｜大考中心", "url": "https://www.ceec.edu.tw/xmdoc/cont?xsmsid=0J071624926253508127&sid=0M090357391698958860" },
+        { "title": "【111學測英文】大考中心嚴選10篇佳作｜大學問", "url": "https://www.unews.com.tw/News/Info/5476" }
+      ]
+    },
+    {
+      "id": "112",
+      "year": "112",
+      "examLabel": "112 學年度學科能力測驗",
+      "themeZh": "表情符號的使用與誤會",
+      "themeEn": "Using Emojis: Functions & Misunderstandings",
+      "prompt": {
+        "context": "題目提供四張表情符號（emoji）圖片。",
+        "paragraphs": [
+          { "title": "第一段", "requirement": "說明人們為何喜歡使用表情符號，並從所附表情符號中舉一至二例，說明其溝通功能。" },
+          { "title": "第二段", "requirement": "以自身或親友經驗為例，敘述使用表情符號造成的誤會或困擾，以及化解的方法。" }
+        ],
+        "note": "第一段偏『說明功能』，第二段偏『敘事＋問題解決』，需要一個具體事件。"
+      },
+      "ideaGroups": [
+        {
+          "label": "第一段：人們為何喜歡用表情符號",
+          "angles": [
+            {
+              "name": "效率與情緒傳達",
+              "nameEn": "Efficiency & Emotional Clarity",
+              "coreArgument": "一個表情符號就能立刻傳達情緒，比打一長串文字更快、更直覺，也讓平淡的文字多了『溫度』。",
+              "supportingPoints": [
+                "傳一個 😂 立刻讓對方知道你在開玩笑",
+                "😢 不用多做解釋就能表達難過",
+                "聊天時能節省輸入文字的時間",
+                "讓純文字訊息讀起來更有『人味』"
+              ],
+              "usefulVocab": ["convey emotion（傳達情緒）", "at a glance（一眼就）", "come across as（給人...的感覺）", "add emotional color to（為...增添情緒色彩）"],
+              "usefulSentences": [
+                "A single emoji can say what many words cannot.",
+                "When I send 😂, my friend instantly knows I'm joking, without any further explanation.",
+                "Emojis add warmth and emotional color to otherwise plain text messages."
+              ]
+            },
+            {
+              "name": "跨越語言與世代的溝通",
+              "nameEn": "Crossing Language & Generation Gaps",
+              "coreArgument": "表情符號像一種『世界共通語言』，讓不同語言、不同世代的人也能順利溝通。",
+              "supportingPoints": [
+                "👍 在幾乎每個文化裡都被理解為『沒問題』",
+                "和外國朋友聊天時，表情符號能減少誤會",
+                "讓詞彙量有限的長輩也能『參與』家族群組對話"
+              ],
+              "usefulVocab": ["universal language（世界通用語言）", "transcend language barriers（跨越語言障礙）", "bridge the gap（弭平差距）", "regardless of age or nationality（不分年齡或國籍）"],
+              "usefulSentences": [
+                "Even when my grandmother doesn't know much English, a 👍 or ❤️ lets her join our family group chat.",
+                "Emojis act like a universal language that everyone can understand at a glance."
+              ]
+            },
+            {
+              "name": "緩和語氣、避免衝突",
+              "nameEn": "Softening Tone & Avoiding Conflict",
+              "coreArgument": "文字訊息少了語氣與表情，容易顯得生硬；加上合適的表情符號能讓請求或道歉聽起來更委婉、更有禮貌。",
+              "supportingPoints": [
+                "「可以現在傳給我嗎？😅」聽起來比命令句友善許多",
+                "🙏 放在道謝之後，讓感謝更真誠",
+                "降低純文字容易被誤讀成『不耐煩』或『沒禮貌』的風險"
+              ],
+              "usefulVocab": ["soften the tone（軟化語氣）", "come across as rude（顯得沒禮貌）", "defuse tension（化解緊張）", "lighten the mood（緩和氣氛）"],
+              "usefulSentences": [
+                "Without a tone of voice, plain text can easily sound cold or even rude.",
+                "Adding a small 😅 after a blunt request instantly softens it and makes it sound more polite."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "第二段：表情符號造成的誤會與化解",
+          "angles": [
+            {
+              "name": "玩笑被誤解為認真",
+              "nameEn": "Sarcasm Misread as Sincere",
+              "coreArgument": "傳出去的『玩笑表情』被對方照字面解讀，反而造成不必要的尷尬或誤會。",
+              "supportingPoints": [
+                "情境：對好朋友傳了 🙄 想開個小玩笑",
+                "誤會：朋友卻以為我真的在生氣，氣氛瞬間變得尷尬",
+                "化解：立刻打電話／傳語音解釋原本的語氣",
+                "後續：和熟一點的朋友約定，開玩笑時多加『haha』等文字輔助說明"
+              ],
+              "usefulVocab": ["misinterpret（誤解）", "take something the wrong way（會錯意）", "sarcasm（諷刺、揶揄）", "clear up a misunderstanding（澄清誤會）"],
+              "usefulSentences": [
+                "She thought my 🙄 meant I was angry at her, when I actually meant it as a joke.",
+                "I quickly called her to clear up the misunderstanding before it turned into a real argument."
+              ]
+            },
+            {
+              "name": "世代認知差異",
+              "nameEn": "A Generational Gap in Meaning",
+              "coreArgument": "同一個表情符號，在不同世代眼中代表的語氣完全不同，導致長輩／師長誤讀了訊息的態度。",
+              "supportingPoints": [
+                "情境：傳訊息給老師時用了 🙂 表示禮貌",
+                "誤會：對方卻覺得這個表情『冷淡』甚至『帶點諷刺』",
+                "化解：下一則訊息用文字明確說明自己的原意",
+                "後續：和長輩或師長溝通前，先想想這個表情符號『對他們來說』的意思"
+              ],
+              "usefulVocab": ["passive-aggressive（表面配合、實則不滿的）", "generational gap（世代差異）", "come across differently（給人不同的感受）", "double-check（再三確認）"],
+              "usefulSentences": [
+                "To me, 🙂 simply meant 'no problem,' but to my teacher it sounded almost sarcastic.",
+                "I learned that the same emoji can carry a completely different tone across generations."
+              ]
+            },
+            {
+              "name": "不同裝置顯示不同",
+              "nameEn": "Emojis Rendering Differently Across Devices",
+              "coreArgument": "同一個表情符號在不同手機品牌上顯示的樣子不同，導致對方誤讀了我真正的情緒。",
+              "supportingPoints": [
+                "情境：傳了一個以為是『開心微笑』的表情",
+                "誤會：在對方手機上顯示成另一種較『得意、諷刺』的樣子",
+                "化解：立刻補一則純文字訊息說明真正的意思",
+                "後續：和使用不同系統的朋友聊天時，重要訊息盡量搭配文字說明"
+              ],
+              "usefulVocab": ["render differently（顯示效果不同）", "cross-platform（跨平台）", "follow up with（用...跟進、補充）"],
+              "usefulSentences": [
+                "The same emoji looked completely different on his phone than on mine, and he thought I was being sarcastic.",
+                "I followed up with a plain-text message to make sure my true intention was clear."
+              ]
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "第一段的『舉例』要真的點名一兩個表情符號並說明它的功能，不能只寫抽象概念沒有例子。",
+        "第二段一定要是『一次具體事件』：誰、傳了什麼、對方怎麼誤會、怎麼化解——四個要素盡量都寫到。",
+        "『化解方法』最好呼應成一個小結論或學到的教訓，讓文章有收尾感。"
+      ],
+      "sources": [
+        { "title": "112學年度學科能力測驗英文作文佳作｜大考中心", "url": "https://www.ceec.edu.tw/xmdoc/cont?xsmsid=0J071624926253508127&sid=0N089635234967309929" },
+        { "title": "【112學測英文】大考中心嚴選9篇佳作｜大學問", "url": "https://www.unews.com.tw/News/Info/6732" }
+      ]
+    },
+    {
+      "id": "113",
+      "year": "113",
+      "examLabel": "113 學年度學科能力測驗",
+      "themeZh": "機器人小幫手",
+      "themeEn": "My Robot Helper",
+      "prompt": {
+        "context": "題目提供三張圖片，呈現這個世代青少年常遇到的三種困擾：課業表現不如預期／在意他人眼光（同儕比較）／第一次心碎等情感困擾。",
+        "paragraphs": [
+          { "title": "第一段", "requirement": "從三張圖片呈現的問題中，選出你最想讓機器人小幫手解決的一項，並說明原因。" },
+          { "title": "第二段", "requirement": "說明這個機器人小幫手該具備什麼特質或能力，以及如何與你分工合作解決這個問題。" }
+        ],
+        "note": "圖片細節依各家補教與媒體報導整理，正式文字說明仍以大考中心公布原文為準；三個問題方向大致落在『課業』『人際比較』『情感』三類。"
+      },
+      "ideaGroups": [
+        {
+          "label": "三選一：想解決的問題與機器人設計",
+          "angles": [
+            {
+              "name": "課業壓力",
+              "nameEn": "Academic Stress",
+              "coreArgument": "不管多努力唸書，成績都跟不上付出的努力，這種落差感讓人焦慮，也擠壓了其他興趣的時間。",
+              "supportingPoints": [
+                "選擇原因：努力與成果不成正比，造成長期焦慮",
+                "機器人特質：像有耐心的家教，用簡單的方式解釋難懂觀念",
+                "機器人能力：追蹤學習進度，找出真正的弱點科目",
+                "分工合作：機器人負責複習提醒與出題測驗，我負責實際理解與練習",
+                "互動方式：用溫和提醒取代責備，減少讀書時的壓力"
+              ],
+              "usefulVocab": ["underperform（表現不如預期）", "academic pressure（課業壓力）", "tailor-made study plan（量身訂做的讀書計畫）", "keep track of progress（追蹤進度）", "non-judgmental（不帶批判的）"],
+              "usefulSentences": [
+                "No matter how hard I study, my grades never seem to reflect my effort.",
+                "I would want my robot assistant to act like a patient tutor who explains things at my own pace.",
+                "It would track my weak points and remind me — gently, not harshly — what to review next."
+              ]
+            },
+            {
+              "name": "在意他人眼光",
+              "nameEn": "Peer Pressure & Social Comparison",
+              "coreArgument": "在學校和社群媒體上不斷把自己和同學比較，容易產生自我懷疑，這種心理負擔比課業本身更難處理。",
+              "supportingPoints": [
+                "選擇原因：長期和他人比較，造成自信心低落",
+                "機器人特質：像沉穩、正向的教練，不帶批判地傾聽",
+                "機器人能力：適時提醒我已經滑手機比較太久，該休息一下",
+                "分工合作：機器人負責在我快陷入負面情緒時給我小小提醒，我負責練習正向自我對話",
+                "互動方式：一起記錄並慶祝小小的成就，累積自信"
+              ],
+              "usefulVocab": ["peer pressure（同儕壓力）", "social comparison（社會比較）", "self-doubt（自我懷疑）", "boost one's confidence（提升自信）", "gentle reminder（溫和的提醒）"],
+              "usefulSentences": [
+                "I often catch myself comparing my life to my classmates' perfectly filtered photos online.",
+                "My robot assistant would be like a calm, encouraging coach, reminding me of my own strengths whenever I start to doubt myself."
+              ]
+            },
+            {
+              "name": "情感困擾／第一次心碎",
+              "nameEn": "Emotional Distress & First Heartbreak",
+              "coreArgument": "第一次遇到感情上的挫折時，常常不知道怎麼消化情緒，也不知道怎麼跟爸媽開口，這種孤單感需要有人陪伴。",
+              "supportingPoints": [
+                "選擇原因：不知如何處理心碎的情緒，又不好意思跟家人說",
+                "機器人特質：耐心、不批判、隨時願意傾聽",
+                "機器人能力：先傾聽感受，而不是急著給建議",
+                "分工合作：機器人負責陪伴與建議轉移注意力的活動（散步、興趣），我負責決定要不要照做",
+                "互動方式：尊重隱私，不會把心事『回報』給家人"
+              ],
+              "usefulVocab": ["heartbreak（心碎）", "process one's emotions（消化情緒）", "non-judgmental（不帶批判的）", "comforting（安慰人的）", "respect one's privacy（尊重隱私）", "cope with（應付、處理）"],
+              "usefulSentences": [
+                "After my first heartbreak, I didn't know how to put my feelings into words, let alone talk to my parents about it.",
+                "I would want a robot that simply listens first, without jumping straight to advice.",
+                "It could gently suggest a walk or a favorite hobby to help me cope, while always respecting my privacy."
+              ]
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "第一段只需要『選一個』問題並解釋原因，不用把三個問題都寫進去，寫太多反而模糊焦點。",
+        "第二段的『特質』與『能力』盡量分開各寫一兩句，並具體描述『如何分工』，而不是只說機器人『很聰明』。",
+        "可以用假設語氣（If I had a robot helper, it would...）讓語氣更自然。"
+      ],
+      "sources": [
+        { "title": "113學年度學科能力測驗英文作文佳作｜大考中心", "url": "https://www.ceec.edu.tw/xmdoc/cont?xsmsid=0J071624926253508127&sid=0O089336014967309929" },
+        { "title": "【113學測英文】大考中心嚴選10篇佳作｜大學問", "url": "https://www.unews.com.tw/News/Info/7461" },
+        { "title": "113學測英文作文佳作出爐，高中生最大情緒困擾是？｜翻轉教育", "url": "https://flipedu.parenting.com.tw/article/009194" }
+      ]
+    },
+    {
+      "id": "114",
+      "year": "114",
+      "examLabel": "114 學年度學科能力測驗",
+      "themeZh": "颱風假",
+      "themeEn": "Typhoon Day",
+      "prompt": {
+        "context": "每次颱風接近台灣，各縣市政府都要依氣象預報決定隔天是否停止上班上課。題目提供兩張對比圖片：一張是電影院前大排長龍，另一張是有人冒著風雨騎機車通勤。",
+        "paragraphs": [
+          { "title": "第一段", "requirement": "依對比圖片，描述颱風天可能出現的兩種不同情境。" },
+          { "title": "第二段", "requirement": "說明你對『颱風假』這個議題的看法，並分享自己的經驗。" }
+        ],
+        "note": "評分老師特別提醒：『颱風假』英文慣用說法是 typhoon day / a day off due to a typhoon，避免直接寫成 vacation 或 holiday。"
+      },
+      "ideaGroups": [
+        {
+          "label": "第二段：對颱風假的看法切入角度",
+          "angles": [
+            {
+              "name": "安全優先",
+              "nameEn": "A Safety-First Stance",
+              "coreArgument": "地方政府在判斷是否放颱風假時，應該把安全放在第一位——少一天上課上班可以補回來，但意外無法重來。",
+              "supportingPoints": [
+                "經驗：曾在沒放颱風假的日子裡，冒著強風大雨騎車上學，感覺很危險",
+                "論點：路樹倒塌、道路淹水等風險不該被輕忽",
+                "對比：課業或工作進度可以之後補上，但意外造成的傷害無法挽回",
+                "結論：寧可保守判斷，也不要讓學生和上班族冒險通勤"
+              ],
+              "usefulVocab": ["err on the side of caution（寧可保守判斷）", "prioritize safety（把安全放第一）", "make up for lost time（補回落後的時間／進度）", "hazardous conditions（危險的天候狀況）"],
+              "usefulSentences": [
+                "In my view, safety should always come before convenience or productivity.",
+                "I still remember riding to school in strong wind and rain because no typhoon day was declared, and it genuinely felt dangerous.",
+                "A missed day of class can always be made up later, but an accident cannot be undone."
+              ]
+            },
+            {
+              "name": "反思『一刀切』的判斷標準",
+              "nameEn": "Critiquing the One-Size-Fits-All Rule",
+              "coreArgument": "目前颱風假常常依單一測站的風速決定，卻忽略了同一縣市內不同地區的實際天候差異，判斷標準應該更彈性。",
+              "supportingPoints": [
+                "經驗：我家這邊幾乎沒什麼風雨，學校卻照常放假；或反過來，山區朋友風雨很大卻沒放假",
+                "論點：單一測站的數字不能代表整個地區的真實狀況",
+                "後果：造成『該放沒放』或『不用放卻放了』的資源／時間浪費",
+                "建議：可以考慮以區域、學區為單位做更細緻的判斷"
+              ],
+              "usefulVocab": ["one-size-fits-all（一體適用、一刀切）", "localized decision（因地制宜的決定）", "inconsistent（不一致的）", "measuring station（氣象測站）", "disproportionate（不成比例的）"],
+              "usefulSentences": [
+                "The problem is that one measuring station's wind speed can decide the fate of an entire city, even though conditions vary drastically between districts.",
+                "In my neighborhood the storm barely arrived, yet school was cancelled anyway, while a friend living in the hills was stuck at home without power and no day off had even been announced."
+              ]
+            },
+            {
+              "name": "難得的家庭充電時光",
+              "nameEn": "A Rare Chance to Rest & Bond with Family",
+              "coreArgument": "除了安全考量，偶爾一次的颱風假也讓學生能難得地放下課業壓力，是很珍貴的休息與家庭相處時光。",
+              "supportingPoints": [
+                "經驗：颱風假在家和家人一起看電影、煮飯、補眠",
+                "對比：和平常趕課趕考的忙碌生活形成強烈對比",
+                "論點：適度的休息其實有助於接下來更有效率地讀書",
+                "但需節制：這種好處建立在『不常發生』的前提上，不代表應該常常放假"
+              ],
+              "usefulVocab": ["guilt-free break（沒有罪惡感的休息）", "recharge（充電、恢復精神）", "quality family time（高品質的家庭時光）", "constant pressure（持續不斷的壓力）"],
+              "usefulSentences": [
+                "Typhoon days are one of the few times my family gets to slow down and spend a whole day together.",
+                "Even though it comes from something as troublesome as a storm, that unplanned day off gives us a guilt-free chance to recharge."
+              ]
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "第一段的『兩種情境』要對比清楚：一種是『照常放假、輕鬆度過』，一種是『沒放假、被迫在風雨中活動』，描述時可加入天氣細節（strong wind, heavy rain, flooded streets）。",
+        "第二段建議先表態（立場），再用一個具體經驗支撐，最後給一個小結論，結構會更完整。",
+        "避免全文只停留在『應該/不應該放假』的口號，要有具體理由與例子。"
+      ],
+      "sources": [
+        { "title": "114學年度學科能力測驗英文作文佳作｜大考中心", "url": "https://www.ceec.edu.tw/xmdoc/cont?xsmsid=0J071624926253508127&sid=0P086574209329404252" },
+        { "title": "【114學測英文】大考中心嚴選7篇佳作｜大學問", "url": "https://www.unews.com.tw/News/Info/8815" },
+        { "title": "114學測英文／補教預估五標出爐！讚考題出得好「颱風假」2用法不要寫｜聯合新聞網", "url": "https://udn.com/news/story/124303/8500387" }
+      ]
+    },
+    {
+      "id": "115",
+      "year": "115",
+      "examLabel": "115 學年度學科能力測驗",
+      "themeZh": "毛小孩：寵物成為家人",
+      "themeEn": "Fur Babies: Pets as Family Members",
+      "prompt": {
+        "context": "近年台灣養寵物風氣日漸普及，寵物在人們生活中的角色也與過去不同。題目提供兩張對比照片：一張呈現養育小孩的情境，一張呈現照顧毛小孩（寵物）的情境。",
+        "paragraphs": [
+          { "title": "第一段", "requirement": "描述圖片中所呈現的現象（例如寵物被當成家人般照顧的畫面）。" },
+          { "title": "第二段", "requirement": "依自身經驗或觀察，說明此現象的原因，以及可能帶來的影響。" }
+        ],
+        "note": "命題趨勢從單純『看圖描述』轉為『圖文描述＋議論』，第二段特別看重『原因』與『影響』兩個面向是否都有說明。"
+      },
+      "ideaGroups": [
+        {
+          "label": "第二段：現象的原因與影響",
+          "angles": [
+            {
+              "name": "少子化與晚婚下的情感替代",
+              "nameEn": "Declining Birth Rate & Delayed Marriage",
+              "coreArgument": "越來越多年輕人選擇晚婚或不生小孩，寵物因此填補了原本可能由孩子扮演的情感陪伴角色，同時負擔相對較輕。",
+              "supportingPoints": [
+                "觀察：親戚朋友把狗當成自己的孩子看待，甚至幫牠慶生、買衣服",
+                "原因：養育孩子的經濟與時間成本遠高於養寵物",
+                "影響：寵物產業蓬勃發展（寵物餐廳、寵物醫院、寵物友善空間增加）",
+                "影響：『毛小孩爸媽 (pet parent)』的身分越來越被社會接受"
+              ],
+              "usefulVocab": ["declining birth rate（少子化）", "delayed marriage（晚婚）", "emotional companionship（情感陪伴）", "substitute for（替代）", "pet-friendly（寵物友善的）"],
+              "usefulSentences": [
+                "As more young people in Taiwan choose to marry later or not have children at all, many are turning to pets to fill that emotional space.",
+                "My aunt, for example, treats her dog like her own child, even celebrating its birthday every year."
+              ]
+            },
+            {
+              "name": "社群媒體助長毛小孩文化",
+              "nameEn": "Social Media Fueling \"Fur Baby\" Culture",
+              "coreArgument": "社群媒體上大量可愛、被精心打扮的寵物照片，讓人們逐漸把寵物視為家庭成員甚至『網紅』，而非單純的動物。",
+              "supportingPoints": [
+                "觀察：追蹤寵物網紅帳號，看到寵物穿搭、用寵物推車的畫面",
+                "原因：這類內容被大量分享、按讚，形成一種流行文化",
+                "影響：養寵物的花費（服飾、美容、攝影）大幅提高",
+                "影響：也可能讓人一時衝動養寵物，卻沒做好長期照顧的準備"
+              ],
+              "usefulVocab": ["fur baby（毛小孩）", "pamper（寵愛、嬌養）", "showcase（展示）", "blur the line between（模糊...之間的界線）", "impulsive decision（衝動的決定）"],
+              "usefulSentences": [
+                "Scrolling through social media, I constantly see adorable pets dressed in tiny outfits, living what looks like a pampered, human-like life.",
+                "This kind of content blurs the line between owning a pet and raising a family member, encouraging more people to see their pets the same way."
+              ]
+            },
+            {
+              "name": "陪伴需求提升，寵物成情感支持",
+              "nameEn": "Rising Need for Companionship & Emotional Support",
+              "coreArgument": "在忙碌、有時甚至孤立的現代生活中，寵物提供了穩定、不帶批判的陪伴，對主人的心理健康有實際幫助。",
+              "supportingPoints": [
+                "觀察：讀書壓力大時，陪家裡的狗玩十分鐘就能放鬆不少",
+                "原因：寵物不會『回嘴』或增加人際壓力，陪伴很單純",
+                "影響：越來越多人重視寵物對心理健康的正面幫助（寵物友善空間、動物輔助療法）",
+                "影響（反思）：但也要注意，不能讓寵物完全取代與人的真實互動"
+              ],
+              "usefulVocab": ["emotional support（情感支持）", "unconditional companionship（無條件的陪伴）", "judgment-free（不帶批判的）", "unwind（放鬆）", "over-reliance（過度依賴）"],
+              "usefulSentences": [
+                "After a stressful day of studying, playing with my dog for even ten minutes helps me unwind in a way that talking to people sometimes can't.",
+                "Pets offer a kind of unconditional companionship that doesn't come with judgment or pressure, which is exactly what many busy, stressed-out people are looking for today."
+              ]
+            }
+          ]
+        }
+      ],
+      "tips": [
+        "第一段先客觀描述『現象』本身（圖片裡呈現的畫面與對比），先不要急著給意見，意見留到第二段。",
+        "第二段『原因』與『影響』最好都各寫一到兩句，只寫原因沒寫影響（或反過來）容易被扣內容分。",
+        "可以適度加入一個反思句，讓文章不只是『稱讚』這個現象，展現更成熟的思辨。"
+      ],
+      "sources": [
+        { "title": "115學年度學科能力測驗英文作文佳作｜大考中心", "url": "https://www.ceec.edu.tw/xmdoc/cont?xsmsid=0J071624926253508127&sid=0Q077622448864496628" },
+        { "title": "【115學測英文】大考中心嚴選10篇佳作｜大學問", "url": "https://www.unews.com.tw/News/Info/10782" },
+        { "title": "115 學測英文解析：詞彙大玩「一字多義」，作文聚焦「毛小孩」社會現象｜1111落點分析", "url": "https://exam-match.1111.com.tw/blog/3380ebbe-6b6f-405c-b38e-9d775da42bbd" }
+      ]
+    }
+  ]
+}
